@@ -18,3 +18,4 @@ For the most part, Apskel application development will consist of module develop
 * Not well optimized for Single Page applications
 * View templates are server-side compiled, no real-time data synchronization
 
+**For more information, refer to the included "documentation.pdf" file.**
